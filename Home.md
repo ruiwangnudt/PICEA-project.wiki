@@ -1,3 +1,10 @@
-Welcome to the PICEA-project wiki!
+Preference-inspired co-evolutionary algorithm (PICEA) is a novel class of algorithm for multi/many-objective optimization. 
+Evolutionary multi-objective optimisation (EMO) algorithms have proven effective for solving MOPs with two or three conicting objectives. Whilst these methods were know to scale reasonably with the number of decision variables in the problem, with only moderate deterioration in performance for realistic numbers of decision variables (e.g. 10-100), until recently very little was known about how EMO algorithms scaled with the number of objectives. Over the last decade, various studies have identied that many of the most popular
+EMO algorithms (e.g., MOGA, NSGA-II) suer a major failure mode when the number of con
+icting objectives increases beyond three. These algorithms have therefore found to be fundamentally unsuitable for the common real-world situation of problems featuring four or more objectives - and methods for the solution of these many-objective optimisation problems (MaOPs) is now a hot topic in the EMO community.
 
-Preference-inspired co-evolutionary algorithm (PICEA) is a novel class of algorithm for multi/many-objective optimization. In PICEA two populations, a set of candidate solutions and a set of decision maker preferences are coevolved in the search process.  
+The ingenuity in PICEAs lies in the simple recognition that decision-maker preferences bring additional comparability between solutions that is otherwise missing from the standard Pareto dominance relation used in traditional EMO algorithms. What follows from this realisation is the hypothesis that, by maintaining a family of preferences during search, then there may be sucient comparability to find the Pareto optimal set. 
+
+The proposed working principle of PICEA is, in essence, a generalisation of the known decomposition approach in mathematical programming in which the preferences are encoded in a set of weight vectors. Where PICEA is important in generalising this concept to any type of preference information (e.g. goals) and also providing a means of adapting the set of preferences to drive the search eectively in the absence of a known problem geometry.
+
+Up to now, two formulations of PICEAs are developed, PICEA-g and PICEA-w. 
