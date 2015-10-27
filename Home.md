@@ -5,6 +5,6 @@ icting objectives increases beyond three. These algorithms have therefore found 
 
 The ingenuity in PICEAs lies in the simple recognition that decision-maker preferences bring additional comparability between solutions that is otherwise missing from the standard Pareto dominance relation used in traditional EMO algorithms. What follows from this realisation is the hypothesis that, by maintaining a family of preferences during search, then there may be sucient comparability to find the Pareto optimal set. 
 
-The proposed working principle of PICEA is, in essence, a generalisation of the known decomposition approach in mathematical programming in which the preferences are encoded in a set of weight vectors. Where PICEA is important in generalising this concept to any type of preference information (e.g. goals) and also providing a means of adapting the set of preferences to drive the search eectively in the absence of a known problem geometry.
+The proposed working principle of PICEA is, in essence, a generalisation of the known decomposition approach in mathematical programming in which the preferences are encoded in a set of weight vectors. Where PICEA is important in generalising this concept to any type of preference information (e.g. goals) and also providing a means of adapting the set of preferences to drive the search effectively in the absence of a known problem geometry.
 
-Up to now, two formulations of PICEAs are developed, PICEA-g and PICEA-w. 
+Up to now, two formulations of PICEAs are developed, PICEA-g (PICEA using goal vectors) and PICEA-w (PICEA using weight vectors). 
